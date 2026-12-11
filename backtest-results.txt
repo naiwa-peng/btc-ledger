@@ -1,0 +1,12 @@
+practice window: 288 steps, 1796084100000 .. 1796342400000 (ms epoch)
+
+entry                         final BTC  worst DD      score  trades  eligible
+hold (null entry)              1.000000     0.00%   1.000000       0  NO (no trade)
+buy&hold ETH 100%              1.088573     1.81%   1.068868       1  yes
+buy&hold SOL 100%              1.064418     3.60%   1.026067       1  yes
+buy&hold RAY 100%              1.092053     4.73%   1.040419       1  yes
+baseline momentum-python       0.787967    21.20%   0.620892     440  yes
+our bot (main.py)              1.012290     1.41%   0.998057       5  yes
+
+deterministic across two runs: True
+note: practice window only; the final replays 2026-12-11T12:15Z..2026-12-14T12:00Z, recorded after entries close.
